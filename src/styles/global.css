@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Tailwind 3's font stack; Tailwind 4.3's default renders differently */
+  --font-sans:
+    ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --color-bg: #fef0da;
+  --color-main: #f4400d;
+  --color-aux1: #2f2a76;
+  --color-aux2: #3aaab2;
+}

@@ -1,4 +1,5 @@
 ---
+import '../styles/global.css'
 import { Image } from 'astro:assets'
 import { statuses } from '../util/status'
 import CodeSnippet from '../components/CodeSnippet.astro'
@@ -14,7 +15,7 @@ const statusString = `${status.code} - ${status.message}`
 
 const images = import.meta.glob('../../public/*')
 
-const socialImageURL = new URL(`/${code}.jpg`, Astro.url);
+const socialImageURL = new URL(`/${code}.jpg`, Astro.url)
 ---
 
 <!doctype html>
@@ -30,7 +31,8 @@ const socialImageURL = new URL(`/${code}.jpg`, Astro.url);
     <script
       data-goatcounter='https://capycodes.goatcounter.com/count'
       async
-      src='//gc.zgo.at/count.js'></script>
+      src='//gc.zgo.at/count.js'
+    ></script>
     <meta name='generator' content={Astro.generator} />
     <title>{statusString}</title>
     <meta property='og:image' content={socialImageURL} />
@@ -47,13 +49,9 @@ const socialImageURL = new URL(`/${code}.jpg`, Astro.url);
       <a href='/' class='w-full max-w-3xl'>
         <Image src={bannerSvg} alt='A capybara' format='svg' loading='eager' />
       </a>
-      <div
-        class='flex flex-wrap items-center w-full md:max-w-5xl gap-6 md:gap-0'
-      >
+      <div class='flex flex-wrap items-center w-full md:max-w-5xl gap-6 md:gap-0'>
         <div class='w-full md:w-1/2 order-first'>
-          <h2
-            class='md:hidden font-heading text-3xl md:text-5xl text-gray-900 font-semibold mb-8 mt-5 md:mt-0'
-          >
+          <h2 class='md:hidden font-heading text-3xl md:text-5xl text-gray-900 font-semibold mb-8 mt-5 md:mt-0'>
             <span class='block text-7xl font-extrabold'>{status.code}</span>
             {status.message}
           </h2>
@@ -65,9 +63,7 @@ const socialImageURL = new URL(`/${code}.jpg`, Astro.url);
           />
         </div>
         <div class='w-full md:w-1/2 md:px-8 flex flex-col gap-4'>
-          <h2
-            class='hidden font-heading text-4xl md:text-5xl text-gray-900 font-semibold mb-8 mt-5 md:mt-0 md:block'
-          >
+          <h2 class='hidden font-heading text-4xl md:text-5xl text-gray-900 font-semibold mb-8 mt-5 md:mt-0 md:block'>
             <span class='block text-9xl font-extrabold'>{status.code}</span>
             {status.message}
           </h2>

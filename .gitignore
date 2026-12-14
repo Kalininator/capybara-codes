@@ -23,3 +23,6 @@ pnpm-debug.log*
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# vercel build output
+.vercel/

@@ -7,27 +7,33 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "lint": "eslint .",
+    "test": "playwright test"
+  },
+  "engines": {
+    "node": "24.x"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.1.6",
-    "@astrojs/tailwind": "^5.1.1",
-    "@astrojs/vercel": "^7.8.1",
-    "astro": "^4.15.9",
-    "tailwindcss": "^3.3.3",
-    "yaml": "^2.5.1"
+    "@astrojs/sitemap": "^3.7.8",
+    "@astrojs/vercel": "^12.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.1",
+    "tailwindcss": "^4.3.5",
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.48.2",
-    "@types/node": "^22.9.0",
-    "@typescript-eslint/parser": "^6.5.0",
-    "eslint": "^8.48.0",
-    "eslint-config-prettier": "^9.0.0",
-    "eslint-plugin-astro": "^0.29.0",
-    "eslint-plugin-jsx-a11y": "^6.7.1",
-    "eslint-plugin-prettier": "^5.0.0",
-    "prettier": "^3.0.3",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "eslint-plugin-jsx-a11y-x": "^0.2.1",
+    "eslint-plugin-prettier": "^5.5.7",
+    "prettier": "^3.10.3",
     "prettier-config-standard": "^7.0.0",
-    "prettier-plugin-astro": "^0.12.0"
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0"
   }
 }

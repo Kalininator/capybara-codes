@@ -1,13 +1,14 @@
-import { defineConfig } from 'astro/config';
-import tailwind from "@astrojs/tailwind";
-import vercel from "@astrojs/vercel/serverless";
-
-import sitemap from "@astrojs/sitemap";
+import { defineConfig } from 'astro/config'
+import tailwindcss from '@tailwindcss/vite'
+import vercel from '@astrojs/vercel'
+import sitemap from '@astrojs/sitemap'
 
 // https://astro.build/config
 export default defineConfig({
   site: 'https://capy.codes',
-  integrations: [tailwind(), sitemap()],
-  output: "hybrid",
-  adapter: vercel()
-});
+  integrations: [sitemap()],
+  adapter: vercel(),
+  vite: {
+    plugins: [tailwindcss()]
+  }
+})
